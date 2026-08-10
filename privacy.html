@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HushTube — Privacy Policy</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        max-width: 680px;
+        margin: 48px auto;
+        padding: 0 20px;
+        line-height: 1.6;
+        color: #1a1a1a;
+        background: #ffffff;
+      }
+      h1 {
+        font-size: 24px;
+        margin-bottom: 4px;
+      }
+      .updated {
+        color: #707070;
+        font-size: 13px;
+        margin-top: 0;
+      }
+      h2 {
+        font-size: 17px;
+        margin-top: 32px;
+      }
+      a {
+        color: #065fd4;
+      }
+      code {
+        background: #f2f2f2;
+        padding: 1px 5px;
+        border-radius: 4px;
+        font-size: 90%;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          color: #e8e8e8;
+          background: #181818;
+        }
+        .updated {
+          color: #9a9a9a;
+        }
+        a {
+          color: #3ea6ff;
+        }
+        code {
+          background: #2a2a2a;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>HushTube — Privacy Policy</h1>
+    <p class="updated">Last updated: 19 July 2026</p>
+
+    <p>
+      HushTube is a browser extension that hides the YouTube homepage feed and,
+      optionally, the suggested-videos sidebar. This policy explains what data the
+      extension does and does not handle.
+    </p>
+
+    <h2>Data we collect</h2>
+    <p>
+      <strong>None.</strong> HushTube does not collect, store, or transmit any
+      personal or identifying information. It contains no analytics, no tracking,
+      and makes no network requests to any server.
+    </p>
+
+    <h2>Data we store</h2>
+    <p>
+      The extension stores a single on/off preference — whether the sidebar
+      suggestions should be hidden — using Chrome's
+      <code>chrome.storage.sync</code> API. This value stays within your own
+      browser and your signed-in Chrome sync profile. It is never sent to us or to
+      any third party.
+    </p>
+
+    <h2>Permissions</h2>
+    <p>
+      HushTube requests only the <code>storage</code> permission (to save your
+      toggle preference) and runs its content script solely on
+      <code>youtube.com</code> pages to apply the hiding rules. It does not read,
+      collect, or exfiltrate page content, your account, or your viewing history.
+    </p>
+
+    <h2>Third parties</h2>
+    <p>
+      No data is shared with third parties, because no data is collected. Links
+      within the extension popup (for example, a support link) open external
+      sites in a new tab; those sites have their own privacy policies.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy? Email
+      <a href="mailto:pattarsuraj@gmail.com">pattarsuraj@gmail.com</a>.
+    </p>
+  </body>
+</html>
